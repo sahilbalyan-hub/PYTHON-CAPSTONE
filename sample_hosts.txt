@@ -1,0 +1,6 @@
+# Sample hosts file for safe local testing and demo mode.
+# Standard loopback and local network mappings are preserved by NetShield.
+
+127.0.0.1 localhost
+::1 localhost
+192.168.1.10 dev-server.local
