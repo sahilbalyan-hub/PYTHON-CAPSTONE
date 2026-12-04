@@ -1,3 +1,4 @@
+ HEAD
 # NetShield — Windows Website Blocker
 
 A modern, beginner-friendly desktop Website Blocker for **Windows 10 and Windows 11** built with Python 3.11+ and Tkinter. It blocks distracting websites by mapping both root and `www.` domains to `127.0.0.1` in the Windows `hosts` file, while automatically creating a `hosts.bak` safety backup before making any edits.
@@ -88,3 +89,6 @@ All tests use temporary hosts files and never touch `C:\Windows\System32\drivers
 ```powershell
 python -m unittest tests.py -v
 ```
+
+# PYTHON-CAPSTONE
+ 139025e4cf59af25e9fe3b1a39f3f1f5ca76be74
